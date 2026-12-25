@@ -1,0 +1,35 @@
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <div class="filters">
+    <button
+      *ngFor="let filter of filters"
+      class="filter-btn"
+      [class.active]="activeFilter === filter"
+      (click)="setFilter(filter)">
+      {{ filter }}
+    </button>
+  </div>
+
+  <div class="project-list">
+    <article class="project-card" *ngFor="let project of filteredProjects">
+      <h3>{{ project.title }}</h3>
+      <p class="tools">{{ project.role }}</p>
+      <p class="tools">{{ project.tools }}</p>
+      <p class="desc">{{ project.description }}</p>
+
+
+    </article>
+  </div>
+
+  <!-- Social media links after all projects -->
+  <div class="socials">
+    <a
+      *ngFor="let social of socials"
+      [href]="social.url"
+      target="_blank"
+      rel="noopener noreferrer">
+      {{ social.name }}
+    </a>
+  </div>
+</section>

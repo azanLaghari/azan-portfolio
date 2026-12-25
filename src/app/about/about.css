@@ -1,0 +1,20 @@
+.about {
+  padding: 1.5rem 0 2rem;
+}
+
+.about h2 {
+  font-size: 1.55rem;
+  margin-bottom: 1rem;
+}
+
+.about-text {
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+  max-width: 680px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}

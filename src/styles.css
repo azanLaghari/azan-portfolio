@@ -1,1 +1,86 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #101224;
+  --surface: #191d3a;
+  --border: #2c3260;
+  --text: #ffffff;
+  --muted: #c3c8e6;
+  --accent: #99a7ff;
+  --accent-text: #101224;
+  --pill-bg: transparent;
+  --input-bg: #191d3a;
+}
+
+body.light {
+  --bg: #f5f7ff;
+  --surface: #ffffff;
+  --border: #d0d7f5;
+  --text: #11152c;
+  --muted: #4b5578;
+  --accent: #4f63ff;
+  --accent-text: #ffffff;
+  --pill-bg: transparent;
+  --input-bg: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.25s, color 0.25s;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.35rem;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--text);
+  background: var(--pill-bg);
+}
